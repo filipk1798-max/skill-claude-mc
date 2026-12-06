@@ -7,3 +7,7 @@ Wklejasz config pluginu (Skript, DeluxeMenus, FancyHolograms, skrzynie itd.), a 
 ## Informacje wgrywanie
 
 Żeby wgrać wyślij na czat u claude skill i napisz mu żeby go użył i zrobił np gradinety w nazwach.
+
+## Ważne info
+
+Skille były robione przy pomocy sztucznej inteligencji!
